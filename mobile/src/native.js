@@ -263,8 +263,9 @@
         button.firstChild.textContent = c.name;
         button.lastChild.textContent = [added ? 'Added' : '', c.os, c.host].filter(Boolean).join(' · ');
         button.onclick = () => {
+          const digits = $('add-code').value.replace(/\D/g, '');
           d.close();
-          beginPairing({ host: c.host, port: c.port, id: c.id, publicKey: c.publicKey, code: '' });
+          beginPairing({ host: c.host, port: c.port, id: c.id, publicKey: c.publicKey, code: digits.length === 6 ? digits : '' });
         };
       }
       status.textContent = 'No computers found yet. Check that JConnect is open on the computer and that it’s on the same network, or type its address below.';
@@ -301,8 +302,13 @@
     // With a code, Allow pairs straight away. Without one, someone at the computer is asked to allow this device.
     const useAddress = () => {
       const target = parseAddress(address.value);
-      if (!target) return showError('Type the computer’s address, for example 192.168.1.20.');
       const digits = code.value.replace(/\D/g, '');
+      // A code alone is enough for a computer found on the network. The pairing screen names it before anything is sent.
+      const listed = $('add-nearby-list').children;
+      if (!target && digits.length === 6 && listed.length) {
+        return listed.length === 1 ? listed[0].click() : showError('Choose your computer in the list above.');
+      }
+      if (!target) return showError('Type the computer’s address, for example 192.168.1.20.');
       if (digits && digits.length !== 6) return showError('The pairing code has 6 digits.');
       d.close();
       return beginPairing({ ...target, code: digits, id: '', publicKey: '' });

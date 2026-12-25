@@ -59,7 +59,7 @@ jobs:
           (cd mobile && npm ci) 2>&1 | tee -a ci-logs/1-install.log
 
       - name: Run tests
-        run: node --test mobile/test/ios-sockets.test.js src/web/test/connection.test.js 2>&1 | tee ci-logs/2-tests.log
+        run: node --test mobile/test/ios-sockets.test.js mobile/test/add-computer.test.js src/web/test/connection.test.js 2>&1 | tee ci-logs/2-tests.log
 
       - name: Build the app for the Simulator
         run: |
