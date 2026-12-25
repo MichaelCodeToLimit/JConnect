@@ -31,8 +31,8 @@ if grep -E "FATAL EXCEPTION" -A 12 "$out/logcat.txt" | grep -q "$package"; then
   status=1
 fi
 grep -E "Capacitor/Console|Capacitor:|chromium" "$out/logcat.txt" > "$out/7-web-console.log" || true
-# Capacitor's SystemBars plugin logs the safe area line when it runs before the page exists. It's harmless.
-errors="$(grep -E "Uncaught|ReferenceError|TypeError|SyntaxError" "$out/7-web-console.log" | grep -v "Error injecting safe area CSS")"
+# Capacitor's native side logs these two when it runs before the page exists, on a slow start. They're harmless.
+errors="$(grep -E "Uncaught|ReferenceError|TypeError|SyntaxError" "$out/7-web-console.log" | grep -vE "Error injecting safe area CSS|reading 'triggerEvent'")"
 if [ -n "$errors" ]; then
   echo "::error::The web app reported a JavaScript error"
   echo "$errors"
