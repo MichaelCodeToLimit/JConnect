@@ -15,12 +15,12 @@ permissions:
   contents: write
 
 env:
-  TAG: android-v0.1.0-beta.3
-  TITLE: JConnect 0.1.0 Beta 3 for Android
-  ASSET: JConnect-0.1.0-beta.3.apk
+  TAG: android-v0.1.0-beta.4
+  TITLE: JConnect 0.1.0 Beta 4 for Android
+  ASSET: JConnect-0.1.0-beta.4.apk
   # The app commit the APK was built from, and the APK's SHA-256.
-  TARGET: 2c99af23c0c0e303aba152b89fb611a2466d6e1f
-  SHA256: 58936f5f1f5f1b97bc86ee8edf7227564e8d65e6c7a174015111249631823f8b
+  TARGET: df654babd268c2f76fd753cb509aeef4eecf45a0
+  SHA256: b228d652f646ee8d4d80cc8c9f35f20880c22d367f4d457d97673f2826d6394a
 
 defaults:
   run:
