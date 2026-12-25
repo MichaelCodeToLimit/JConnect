@@ -1,0 +1,7 @@
+status: success
+commit: 067ec50f3cca475ca4a45185b2167e1dba835c43
+run: https://github.com/MichaelCodeToLimit/JConnect/actions/runs/51756757045
+-rw-r--r-- 1 runner runner 35476690 Dec 25 08:42 JConnect-android.apk
+9e491677557db802f811f6c5a227acdc9e4e44fbd4c8f32b9545bf2c2dce0131  JConnect-android.apk
+-rw-r--r-- 1 runner runner 32058305 Dec 25 08:42 JConnect-android-release-unsigned.apk
+49c2dca9d113f0cb9bcfe39c67f2c99e702684659a921ffdd62e41b948f047c2  JConnect-android-release-unsigned.apk

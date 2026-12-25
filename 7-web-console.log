@@ -1,0 +1,64 @@
+12-25 08:44:21.290   519   551 I ActivityManager: Start proc 3061:com.google.android.webview:webview_service/u0a134 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-25 08:44:21.538   519   551 I ActivityManager: Start proc 3073:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {app.jconnect.android/org.chromium.content.app.SandboxedProcessService0:0}
+12-25 08:44:22.250  3073  3073 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-25 08:44:22.450  2871  3116 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/app.jconnect.android/cache/WebView/Default/HTTP Cache/Code Cache/wasm: No such file or directory (2)
+12-25 08:44:22.451  2871  3116 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-25 08:44:22.645  2871  2871 D Capacitor: Starting BridgeActivity
+12-25 08:44:22.695  2871  2871 D Capacitor: Registering plugin instance: CapacitorCookies
+12-25 08:44:22.723  2871  2871 D Capacitor: Registering plugin instance: WebView
+12-25 08:44:22.724  2871  2871 D Capacitor: Registering plugin instance: CapacitorHttp
+12-25 08:44:22.736  2871  2871 D Capacitor: Registering plugin instance: SystemBars
+12-25 08:44:22.740  2871  2871 D Capacitor: Registering plugin instance: JConnectDevice
+12-25 08:44:22.761  2871  2871 D Capacitor: Registering plugin instance: App
+12-25 08:44:22.762  2871  2871 D Capacitor: Registering plugin instance: CapacitorBarcodeScanner
+12-25 08:44:22.863  2871  2871 W Capacitor: Unable to read file at path public/plugins
+12-25 08:44:22.874  2871  2871 D Capacitor: Loading app at http://localhost
+12-25 08:44:22.994  2871  2871 D Capacitor: App started
+12-25 08:44:23.016  2871  2871 D Capacitor: App resumed
+12-25 08:44:23.252  2871  3116 D Capacitor: Handling local request: http://localhost/
+12-25 08:44:23.776  2871  2871 D Capacitor: App paused
+12-25 08:44:23.779  2871  2871 D Capacitor: App stopped
+12-25 08:44:23.780  2871  2871 D Capacitor: Saving instance state!
+12-25 08:44:23.782  2871  2871 D Capacitor: App destroyed
+12-25 08:44:23.936  2871  2871 D Capacitor: Starting BridgeActivity
+12-25 08:44:23.941  2871  2871 D Capacitor: Registering plugin instance: CapacitorCookies
+12-25 08:44:23.946  2871  2871 D Capacitor: Registering plugin instance: WebView
+12-25 08:44:23.947  2871  2871 D Capacitor: Registering plugin instance: CapacitorHttp
+12-25 08:44:23.948  2871  2871 D Capacitor: Registering plugin instance: SystemBars
+12-25 08:44:23.950  2871  2871 D Capacitor: Registering plugin instance: JConnectDevice
+12-25 08:44:23.953  2871  2871 D Capacitor: Registering plugin instance: App
+12-25 08:44:23.956  2871  2871 D Capacitor: Registering plugin instance: CapacitorBarcodeScanner
+12-25 08:44:23.996  2871  2871 W Capacitor: Unable to read file at path public/plugins
+12-25 08:44:23.998  2871  2871 D Capacitor: Loading app at http://localhost
+12-25 08:44:24.020  2871  3110 D Capacitor: Handling local request: http://localhost/
+12-25 08:44:24.023  2871  2871 D Capacitor: App started
+12-25 08:44:24.028  2871  2871 D Capacitor: App resumed
+12-25 08:44:24.088  2871  2871 W cr_AwContents: 	at org.chromium.android_webview.AwContents.m(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:10)
+12-25 08:44:24.088  2871  2871 W cr_AwContents: 	at org.chromium.android_webview.AwContents.h(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:2)
+12-25 08:44:24.088  2871  2871 W cr_AwContents: 	at com.android.webview.chromium.WebViewChromium.evaluateJavaScript(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:37)
+12-25 08:44:24.177  2871  3116 D Capacitor: Handling local request: http://localhost/web.css
+12-25 08:44:24.185  2871  3117 D Capacitor: Handling local request: http://localhost/native.css
+12-25 08:44:24.192  2871  3110 D Capacitor: Handling local request: http://localhost/native.js
+12-25 08:44:24.203  2871  3120 D Capacitor: Handling local request: http://localhost/vendor/nacl-fast.min.js
+12-25 08:44:24.208  2871  3134 D Capacitor: Handling local request: http://localhost/vendor/scrypt.js
+12-25 08:44:24.307   519   551 I ActivityManager: Start proc 3325:com.google.android.webview:webview_apk/u0a134 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-25 08:44:24.338  2871  2871 W cr_AwContents: 	at org.chromium.android_webview.AwContents.m(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:10)
+12-25 08:44:24.338  2871  2871 W cr_AwContents: 	at org.chromium.android_webview.AwContents.h(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:2)
+12-25 08:44:24.338  2871  2871 W cr_AwContents: 	at com.android.webview.chromium.WebViewChromium.evaluateJavaScript(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:37)
+12-25 08:44:24.757  2871  3134 D Capacitor: Handling local request: http://localhost/secure-channel.js
+12-25 08:44:24.758  2871  3134 D Capacitor: Handling local request: http://localhost/identity.js
+12-25 08:44:24.776  2871  3117 D Capacitor: Handling local request: http://localhost/input.js
+12-25 08:44:24.777  2871  3117 D Capacitor: Handling local request: http://localhost/tv.js
+12-25 08:44:24.778  2871  3117 D Capacitor: Handling local request: http://localhost/app.js
+12-25 08:44:24.798  2871  3120 D Capacitor: Handling local request: http://localhost/connection.js
+12-25 08:44:24.952  2871  2871 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-25 08:44:24.968  2871  2871 V Capacitor: callback: 81197415, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-25 08:44:25.080  2871  3116 D Capacitor: Handling local request: http://localhost/favicon.ico
+12-25 08:44:25.786  1753  2106 W earchbox:search: Verification of org.chromium.net.ICronetEngineBuilder org.chromium.net.impl.NativeCronetEngineBuilderImpl.enablePublicKeyPinningBypassForLocalTrustAnchors(boolean) took 149.750ms (26.71 bytecodes/s) (1392B approximate peak alloc)
+12-25 08:44:26.489  3325  3482 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-25 08:44:26.518  1753  3472 W earchbox:search: Verification of org.chromium.net.DnsStatus org.chromium.net.AndroidNetworkLibrary.a(android.net.Network) took 256.587ms (366.35 bytecodes/s) (3624B approximate peak alloc)
+12-25 08:44:40.020  2871  2871 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-25 08:44:40.021  2871  2871 V Capacitor: callback: 81197416, pluginId: JConnectDevice, methodName: checkUpdate, methodData: {}
+12-25 08:44:40.333  2871  4482 D Capacitor: Sending plugin error: {"save":false,"callbackId":"81197416","pluginId":"JConnectDevice","methodName":"checkUpdate","success":false,"error":{"message":"Couldn't check for updates: HTTP 503"}}
+12-25 08:44:40.336  2871  2871 E Capacitor/Console: File:  - Line 330 - Msg: [object Object]
+12-25 08:44:44.841  4591  4591 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
