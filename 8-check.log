@@ -1,0 +1,10 @@
+    iPhone 17 (2842ADE0-EA39-4B18-B79F-3874B9EB5ECE) (Shutdown) 
+test computer on port 47811
+⚡️  [log] - jconnect-self-test: found Test PC
+⚡️  [log] - jconnect-self-test: paired c7fbeaab39838d037725
+⚡️  [log] - jconnect-self-test: status ready
+⚡️  [log] - jconnect-self-test: passed
+The app paired with the test computer and reached it again
+The test computer trusts the app: paired 57af9867368b71b76946 iPhone
+JConnect is still running
+mobile/scripts/ios-check.sh: line 79:  8124 Terminated: 15          node mobile/scripts/test-host.js "$port" > "$out/6-test-computer.log" 2>&1

@@ -1,0 +1,58 @@
+2026-12-25 08:35:52.076 App[8468:26915] DiskCookieStorage changing policy from 2 to 0, cookie file: file:///Users/runner/Library/Developer/CoreSimulator/Devices/2842ADE0-EA39-4B18-B79F-3874B9EB5ECE/data/Containers/Data/Application/C39AA686-CAF0-43D4-94B2-DE56F9E72616/Library/Cookies/app.jconnect.ios.binarycookies
+⚡️  Loading app at capacitor://localhost...
+⚡️  To Native ->  JConnectSocket addListener 91378746
+⚡️  To Native ->  App addListener 91378747
+⚡️  To Native ->  JConnectDevice info 91378748
+⚡️  TO JS {"platform":"ios","camera":false,"television":false,"selfTest":"127.0.0.1:47811?code=772861"}
+⚡️  WebView loaded
+⚡️  To Native ->  JConnectSocket open 91378749
+⚡️  TO JS undefined
+⚡️  TO JS {"id":1,"type":"open"}
+⚡️  To Native ->  JConnectSocket send 91378750
+⚡️  TO JS undefined
+⚡️  TO JS {"id":1,"type":"text","data":"{\"name\":\"Test PC\",\"os\":\"Test\",\"port\":47811,\"type\":\"server-hello\",\"v\":2,\"id\":\"c7fbeaab39838d037725\",\"publicKey\":\"rZodnOGr+NdbDOhxYfbMmKV\/uVgPmWbnsdsnmAmwDJE=\",\"eph\":\"v2Kc9dwR2zCukXhSiHvf9ooOVKmEiiWx+
+⚡️  TO JS {"type":"binary","data":"AAAAAAAAAACGF5XhfHwz0KCFrxR\/jTgM7A7d4jVUv4CI1PLPnyYyzCgPVj5aHmsLuh0NdigRA7nh5wUd7hUPAgU+EqvssbKql\/cn9oqYnXwwNvWi15A4wDnhZtjYwoVYCcY=","id":1}
+⚡️  To Native ->  JConnectSocket close 91378751
+⚡️  To Native ->  JConnectSocket open 91378752
+⚡️  [log] - jconnect-self-test: found Test PC
+⚡️  TO JS undefined
+⚡️  TO JS undefined
+⚡️  TO JS {"id":1,"reason":"","type":"close","code":1000,"clean":true}
+⚡️  TO JS {"type":"open","id":2}
+⚡️  To Native ->  JConnectSocket send 91378753
+⚡️  TO JS undefined
+⚡️  TO JS {"type":"text","data":"{\"name\":\"Test PC\",\"os\":\"Test\",\"port\":47811,\"type\":\"server-hello\",\"v\":2,\"id\":\"c7fbeaab39838d037725\",\"publicKey\":\"rZodnOGr+NdbDOhxYfbMmKV\/uVgPmWbnsdsnmAmwDJE=\",\"eph\":\"KxFXoYoAAuEgZbnMgjLUZOZJ+ULTmlp0OECvQYhx
+⚡️  TO JS {"type":"binary","data":"AAAAAAAAAAAnY2Q9gOBywPZMQfkq9LS+JjSHzzGv4EoDXjeE5NW8D2rpvxKGxUu\/6WHmczAkFuMfqIdtqX0EiC5TPcSxVRCBDvIVtfni5pT\/CBZmoF7AGigmn5pB9c+YC9k=","id":2}
+⚡️  To Native ->  JConnectSocket send 91378754
+⚡️  TO JS undefined
+⚡️  TO JS {"data":"AAAAAAAAAAE4hOIgS7HckwzOD4yftFwigl64fSI2kCxL+YtNzIZeVs8OPpNSYYVh48oQfL9bDdnIr2uxlVjCEeVxae0hsVP+biGIuW0ilTCK","id":2,"type":"binary"}
+⚡️  To Native ->  JConnectSocket send 91378755
+⚡️  TO JS undefined
+⚡️  TO JS {"data":"AAAAAAAAAAI1ZaA73vFmlaUPA4BscAE2G7knQV6aAy7Ljc32TY\/OVglV+LFLii\/nZL1ZqmCRRrX5drf9PYsh7lEfP4BOSgwO0LBWgwbKD2s3KmyXuAPXVVot8NSCI5AEvg3E9bMP8gFchR5O04VDyY6wBBiUVh2n4Y8Ng3hQ2kRfwuiiwPN7X7kfPrxEZ5Vk7IwjDJ6z3gPtzv1urv+W7WF0dX5+dTcSh9AwsOTXp8n+Hu8jpDZOZ
+⚡️  To Native ->  JConnectSocket close 91378756
+⚡️  TO JS undefined
+⚡️  TO JS {"type":"close","id":2,"code":1000,"clean":true,"reason":""}
+⚡️  [log] - jconnect-self-test: paired c7fbeaab39838d037725
+⚡️  To Native ->  JConnectSocket open 91378757
+⚡️  TO JS undefined
+⚡️  TO JS {"type":"open","id":3}
+⚡️  To Native ->  JConnectSocket send 91378758
+⚡️  TO JS undefined
+⚡️  TO JS {"type":"text","data":"{\"name\":\"Test PC\",\"os\":\"Test\",\"port\":47811,\"type\":\"server-hello\",\"v\":2,\"id\":\"c7fbeaab39838d037725\",\"publicKey\":\"rZodnOGr+NdbDOhxYfbMmKV\/uVgPmWbnsdsnmAmwDJE=\",\"eph\":\"89owvYEe4W6m8jHiJJQLuGz0TOyOCMerGPlANsly
+⚡️  TO JS {"id":3,"type":"binary","data":"AAAAAAAAAABgobugcAuCcwtGvuLobTNYhtgAictKXK42c0spLM1r2X4uOXhS9kDBl8dqyCOGt5ghaZCEv5u910u6D5qI71QPYBTv5Y2COuKxbzjLXWCqjcQb4rgzqNIrmH8="}
+⚡️  To Native ->  JConnectSocket close 91378759
+⚡️  [log] - jconnect-self-test: status ready
+⚡️  TO JS undefined
+⚡️  [log] - jconnect-self-test: passed
+⚡️  TO JS {"id":3,"reason":"","type":"close","code":1000,"clean":true}
+⚡️  To Native ->  JConnectSocket open 91378760
+⚡️  TO JS undefined
+⚡️  TO JS {"id":4,"type":"open"}
+⚡️  To Native ->  JConnectSocket send 91378761
+⚡️  TO JS undefined
+⚡️  TO JS {"data":"{\"name\":\"Test PC\",\"os\":\"Test\",\"port\":47811,\"type\":\"server-hello\",\"v\":2,\"id\":\"c7fbeaab39838d037725\",\"publicKey\":\"rZodnOGr+NdbDOhxYfbMmKV\/uVgPmWbnsdsnmAmwDJE=\",\"eph\":\"6k91gzAz\/9L4\/tPqFX+G1zhwpvBLf2\/EJmEmkJsiHAU=\",\"no
+⚡️  TO JS {"data":"AAAAAAAAAAAcvlWefVV94rRyQcbgLbOGOQhq+LTKphJpKdCBcf0G5xe2w0Tgu+IBYupE8RKMrNhBJ9Yq7EBZQDlYWaFFst1CBKTmCib5KJreQGNhR9nC8DkPRyWT2NMtU5g=","id":4,"type":"binary"}
+⚡️  To Native ->  JConnectSocket close 91378762
+⚡️  TO JS undefined
+⚡️  TO JS {"type":"close","id":4,"code":1000,"clean":true,"reason":""}
+app.jconnect.ios: 8468
